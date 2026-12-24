@@ -1,0 +1,39 @@
+{
+  "name": "@local/dsh-token-optimizer",
+  "version": "0.2.0",
+  "description": "Observation-only DSH Host plugin that reports token-meter measurements and visible tool-schema sizes.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cicijones3332221-a11y/dsh-token-optimizer.git"
+  },
+  "homepage": "https://github.com/cicijones3332221-a11y/dsh-token-optimizer#readme",
+  "bugs": {
+    "url": "https://github.com/cicijones3332221-a11y/dsh-token-optimizer/issues"
+  },
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "test"
+  ],
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0",
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

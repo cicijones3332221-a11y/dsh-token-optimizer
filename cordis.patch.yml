@@ -1,0 +1,11 @@
+# DSH Token Optimizer — host-only bundle patch.
+# Phase 1 is observation-only: it never registers or restricts tools and never
+# changes prompts, history, tool results, Mneme, or QQ Link.
+- insert:
+    - id: token-optimizer
+      name: '@local/dsh-token-optimizer'
+      config:
+        enabled: true
+        logOnCreated: true
+        logOnTurnEnd: true
+        includeToolNames: true
